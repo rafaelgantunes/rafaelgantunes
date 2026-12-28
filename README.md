@@ -28,6 +28,7 @@ Agora: um jogo em equipe na **Godot**. 🎮
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/rafaelgantunes/Pygame-Castle-Defenders"><img src="img/1798502179035_image.png" alt="Tela do jogo Castle Defenders: torre no centro cercada por inimigos" width="100%"></a>
       <h3>Castle Defenders</h3>
       <p>Defenda a torre, junte moedas e enfrente chefões cada vez mais fortes. Feito em grupo.</p>
       <p><sub><b>Python · Pygame</b></sub></p>
