@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**rafaelgantunes/rafaelgantunes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Software**, criando jogos e aplicações web.
 
-Here are some ideas to get you started:
+- 🎮 Agora: um jogo em equipe na **Godot**
+- 📚 Estudando: **Java** e **React**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+![Java, JavaScript, React, Python, HTML, CSS, Godot e Git](https://skillicons.dev/icons?i=java,js,react,python,html,css,godot,git)
+
+## Projetos
+
+| Projeto | Feito com |
+|---|---|
+| [Castle Defenders](https://github.com/rafaelgantunes/Pygame-Castle-Defenders) | Python |
+| [Pokédex](https://github.com/rafaelgantunes/PokedexEmReact) | React |
+| [Sistema de matrículas](https://github.com/rafaelgantunes/Sistema_de_matriculas) | Java |
