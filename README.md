@@ -35,11 +35,11 @@ Agora: um jogo em equipe na **Godot**. 🎮
       <p><a href="https://github.com/rafaelgantunes/Pygame-Castle-Defenders">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/rafaelgantunes/PokedexEmReact"><img src="img/1798502495637_image.png" alt="Tela da Pokédex com atributos do Pokémon" width="100%"></a>
+      <a href="https://github.com/Gentil-sudo/pokedex-spring-boot"><img src="img/1798502495637_image.png" alt="Tela da Pokédex com atributos do Pokémon" width="100%"></a>
       <h3>Pokédex</h3>
-      <p>Os 151 primeiros Pokémon, com busca, atributos, versão shiny e treinadores. Feito em dupla.</p>
-      <p><sub><b>React · Vite</b></sub></p>
-      <p><a href="https://github.com/rafaelgantunes/PokedexEmReact">Código</a></p>
+      <p>Pokédex completa, com cadastro, filtros, favoritos e treinadores. Feito em dupla.</p>
+      <p><sub><b>Spring Boot · React · MongoDB</b></sub></p>
+      <p><a href="https://github.com/Gentil-sudo/pokedex-spring-boot">Código</a></p>
     </td>
   </tr>
   <tr>
