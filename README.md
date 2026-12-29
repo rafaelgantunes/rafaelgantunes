@@ -9,7 +9,7 @@
 Estudante de **Engenharia de Software**, criando jogos e aplicações web.<br>
 Agora: um jogo em equipe na **Godot**. 🎮
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-acme-101a.vercel.app)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-16A34A?style=for-the-badge&logo=vercel&logoColor=white)](https://rafildeportfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rafael-g-antunes-8bba733a3/)
 
 </div>
@@ -19,11 +19,11 @@ Agora: um jogo em equipe na **Godot**. 🎮
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://portfolio-acme-101a.vercel.app"><img src="img/portfolio.jpg" alt="Tela do portfólio em forma de terminal" width="100%"></a>
+      <a href="https://rafildeportfolio.vercel.app"><img src="img/portfolio.jpg" alt="Tela do portfólio em forma de terminal" width="100%"></a>
       <h3>Portfólio</h3>
       <p>Meu portfólio em forma de terminal, com comandos para explorar.</p>
       <p><sub><b>React · Vite</b></sub></p>
-      <p><a href="https://github.com/rafaelgantunes/Portfolio">Código</a> · <a href="https://portfolio-acme-101a.vercel.app">Abrir o site</a></p>
+      <p><a href="https://github.com/rafaelgantunes/Portfolio">Código</a> · <a href="https://rafildeportfolio.vercel.app">Abrir o site</a></p>
     </td>
   </tr>
   <tr>
