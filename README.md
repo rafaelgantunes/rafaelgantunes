@@ -35,10 +35,11 @@ Agora: um jogo em equipe na **Godot**. 🎮
       <p><a href="https://github.com/rafaelgantunes/Pygame-Castle-Defenders">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Sistema de Matrículas</h3>
-      <p>Matrículas de uma universidade, com perfis de aluno, professor e secretaria.</p>
-      <p><sub><b>Spring Boot · React · MongoDB</b></sub></p>
-      <p><a href="https://github.com/rafaelgantunes/Sistema_de_matriculas">Código</a></p>
+      <a href="https://github.com/rafaelgantunes/PokedexEmReact"><img src="img/1798502495637_image.png" alt="Tela da Pokédex com atributos do Pokémon" width="100%"></a>
+      <h3>Pokédex</h3>
+      <p>Os 151 primeiros Pokémon, com busca, atributos, versão shiny e treinadores. Feito em dupla.</p>
+      <p><sub><b>React · Vite</b></sub></p>
+      <p><a href="https://github.com/rafaelgantunes/PokedexEmReact">Código</a></p>
     </td>
   </tr>
   <tr>
@@ -49,10 +50,10 @@ Agora: um jogo em equipe na **Godot**. 🎮
       <p><a href="https://github.com/rafaelgantunes/Crud-Aluguel-de-Carros">Código</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Pokédex</h3>
-      <p>Os 151 primeiros Pokémon, com busca, atributos, versão shiny e treinadores. Feito em dupla.</p>
-      <p><sub><b>React · Vite</b></sub></p>
-      <p><a href="https://github.com/rafaelgantunes/PokedexEmReact">Código</a></p>
+      <h3>Sistema de Matrículas</h3>
+      <p>Matrículas de uma universidade, com perfis de aluno, professor e secretaria.</p>
+      <p><sub><b>Spring Boot · React · MongoDB</b></sub></p>
+      <p><a href="https://github.com/rafaelgantunes/Sistema_de_matriculas">Código</a></p>
     </td>
   </tr>
 </table>
